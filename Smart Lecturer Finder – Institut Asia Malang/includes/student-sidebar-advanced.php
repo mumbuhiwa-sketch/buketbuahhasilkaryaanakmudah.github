@@ -1,0 +1,3 @@
+<p class="sidebar-label">MENU MAHASISWA</p>
+<a href="/mahasiswa/dashboard.php">Dashboard</a><a class="active" href="/mahasiswa/search-enhanced.php">Cari Dosen</a><a href="/mahasiswa/campus-map.php">Peta Kampus</a><a href="/mahasiswa/location.php">Lokasi Saya</a><a href="/mahasiswa/buildings.php">Daftar Gedung</a><a href="/mahasiswa/floors.php">Daftar Lantai</a><a href="/mahasiswa/rooms.php">Daftar Ruangan</a><a href="/mahasiswa/3d.php">Denah 3D</a><a href="/mahasiswa/schedule.php">Jadwal Dosen</a><a href="/mahasiswa/history.php">Riwayat Pencarian</a><a href="/mahasiswa/profile.php">Profil Saya</a><a href="/mahasiswa/help.php">Bantuan</a>
+<p class="sidebar-label">AKUN</p><a href="/logout.php">Logout</a>

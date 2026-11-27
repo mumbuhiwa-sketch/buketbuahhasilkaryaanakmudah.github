@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arunika — Portfolio Kreatif</title>
+  <meta name="description" content="Portfolio personal Arunika — designer dan creative developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#081a3c; --deep:#071532; --blue:#193a7b; --gold:#edbd55; --cream:#f8efd7; --muted:#b8c8e1; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--cream); background:#06112b; font-family:'DM Sans',sans-serif; overflow-x:hidden; }
+    body:before { content:""; position:fixed; inset:0; z-index:-2; background:radial-gradient(circle at 50% 0%, #3157a4 0, #112d67 35%, #06112b 85%); }
+    body:after { content:""; position:fixed; inset:0; z-index:-1; opacity:.23; pointer-events:none; background-image:radial-gradient(#fff 0.7px,transparent .8px),radial-gradient(#f0b547 .8px,transparent 1px); background-size:49px 49px,83px 83px; background-position:12px 10px,30px 28px; }
+    .shell { width:min(1240px,calc(100% - 30px)); margin:auto; border-left:1px solid #d4a74b4a; border-right:1px solid #d4a74b4a; background:linear-gradient(180deg,#102b63e8,#091b42f5); box-shadow:0 0 80px #02081699; }
+    .topline { height:7px; background:linear-gradient(90deg,transparent,#e9bb5f,white,#e9bb5f,transparent); opacity:.8; }
+    nav { height:78px; display:flex; align-items:center; justify-content:space-between; padding:0 42px; position:sticky; top:0; z-index:4; background:#081735cc; backdrop-filter:blur(14px); border-bottom:1px solid #d4a74b44; }
+    .brand { display:flex; align-items:center; gap:12px; color:var(--cream); text-decoration:none; font-family:Cinzel,serif; letter-spacing:2px; font-weight:600; }
+    .sigil { width:38px; height:38px; display:grid; place-items:center; border:1px solid var(--gold); border-radius:50%; color:var(--gold); font-family:Georgia,serif; font-size:22px; }
+    .links { display:flex; gap:28px; align-items:center; } .links a { color:#d8e2f1; font-size:12px; letter-spacing:1.5px; text-decoration:none; text-transform:uppercase; } .links a:hover { color:var(--gold); }
+    .menu { display:none; border:0; background:none; color:var(--cream); font-size:26px; }
+    .hero { min-height:660px; padding:75px 8% 48px; position:relative; overflow:hidden; display:flex; align-items:center; }
+    .hero:before { content:""; position:absolute; width:680px; height:680px; border:1px solid #e7b9555e; border-radius:50%; right:-205px; top:-150px; box-shadow:0 0 0 24px #e7b95513,0 0 0 48px #e7b9550c; }
+    .hero:after { content:"✦"; position:absolute; right:9%; top:27%; font-size:23px; color:var(--gold); text-shadow:0 0 20px var(--gold); }
+    .hero-copy { position:relative; z-index:1; max-width:670px; }
+    .eyebrow { color:var(--gold); letter-spacing:5px; font-size:11px; text-transform:uppercase; margin-bottom:22px; }
+    h1 { font:600 clamp(53px,8vw,108px)/.92 Cinzel,serif; letter-spacing:-4px; margin:0; color:#fdf8e8; text-shadow:4px 5px 0 #0b2552; } h1 span { display:block; color:var(--gold); font-family:'Playfair Display',serif; font-style:italic; font-weight:500; letter-spacing:-3px; }
+    .hero p { max-width:500px; color:#c5d4e9; line-height:1.8; margin:29px 0; font-size:16px; }
+    .actions { display:flex; gap:15px; flex-wrap:wrap; } .button { display:inline-flex; align-items:center; gap:10px; padding:14px 22px; color:var(--ink); background:linear-gradient(135deg,#f6d581,#be812d); text-decoration:none; text-transform:uppercase; letter-spacing:1.5px; font-size:11px; font-weight:700; border:1px solid #ffe5a2; box-shadow:0 8px 22px #0004; } .button.alt { color:var(--cream); background:transparent; border-color:#d6ae5d99; box-shadow:none; }
+    .hero-art { position:absolute; width:420px; height:510px; right:8%; bottom:25px; opacity:.96; }
+    .halo { position:absolute; inset:22px 35px 70px; border-radius:48% 48% 10% 10%; background:linear-gradient(140deg,#e5b857,#735421 38%,#102a62 39%,#1d5a92 100%); clip-path:polygon(50% 0,93% 19%,100% 100%,0 100%,7% 19%); box-shadow:inset 0 0 0 2px #f5d47c, 0 0 70px #e5b85752; }
+    .halo:before { content:""; position:absolute; inset:25px; border:1px solid #f7d78099; clip-path:polygon(50% 0,100% 22%,85% 100%,15% 100%,0 22%); }
+    .figure { position:absolute; left:111px; bottom:35px; width:190px; height:390px; } .head { position:absolute; width:65px; height:72px; left:60px; top:22px; border-radius:50% 50% 46% 46%; background:#c78e69; z-index:2; } .head:before { content:""; position:absolute; inset:-15px -10px 25px; border-radius:50% 50% 10% 30%; background:#111928; transform:rotate(7deg); } .body { position:absolute; left:16px; top:84px; width:158px; height:285px; background:linear-gradient(100deg,#0b1a39 10%,#315c92 45%,#091737 47%); clip-path:polygon(38% 0,63% 0,100% 100%,0 100%); border:1px solid #b5d7e5; } .body:after { content:""; position:absolute; width:2px; height:270px; background:#eac15a; left:78px; top:0; transform:rotate(-5deg); box-shadow:0 0 15px #eac15a; } .star { position:absolute; color:#f7d77b; font-size:23px; }
+    .ticker { border-top:1px solid #edd178; border-bottom:1px solid #8c5d23; background:linear-gradient(90deg,#9a6729,#f3c85d,#a96f2b); color:#18274c; padding:17px; text-align:center; font:italic 500 clamp(15px,2vw,23px) 'Playfair Display',serif; letter-spacing:4px; }
+    section { padding:84px 7%; } .section-head { text-align:center; margin-bottom:39px; } .section-head .eyebrow { margin-bottom:12px; } h2 { font:600 clamp(28px,4vw,47px) Cinzel,serif; margin:0; letter-spacing:1px; } .section-head p { color:var(--muted); max-width:540px; margin:13px auto 0; line-height:1.7; font-size:14px; }
+    .projects { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .project { min-height:310px; border:1px solid #d0a74b7d; background:#0b2049; position:relative; overflow:hidden; transition:.35s; } .project:hover { transform:translateY(-8px); box-shadow:0 17px 35px #0006; } .project-art { height:215px; display:grid; place-items:center; position:relative; overflow:hidden; } .project-art:before { content:""; position:absolute; inset:-30%; background:repeating-linear-gradient(135deg,#eabd55 0 2px,transparent 2px 17px); opacity:.3; transform:rotate(-12deg); } .project-art.one { background:linear-gradient(140deg,#11284f,#9a412c 55%,#e0b34e); } .project-art.two { background:linear-gradient(140deg,#253d71,#b5d6db 50%,#d2a045); } .project-art.three { background:linear-gradient(140deg,#111c42,#4c2f6f 50%,#dfb95e); } .project-art strong { position:relative; z-index:1; font:500 42px 'Playfair Display',serif; color:#fff7df; text-shadow:3px 3px #12244f; }.project-info { padding:16px 18px; } .project-info small { color:var(--gold); text-transform:uppercase; letter-spacing:2px; font-size:9px; } .project-info h3 { margin:7px 0 0; font:500 20px Cinzel,serif; }
+    .about { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; background:#07173499; border-top:1px solid #d0a74b44; border-bottom:1px solid #d0a74b44; } .about h2 { margin-bottom:20px; } .about p { color:#becde2; line-height:1.8; font-size:15px; } .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:15px; margin-top:28px; } .stat { padding:20px; background:#112b5b; border-left:2px solid var(--gold); } .stat b { display:block; color:var(--gold); font:600 30px Cinzel,serif; } .stat span { color:#b8c8df; font-size:11px; }
+    .contact { text-align:center; padding-bottom:100px; } .contact p { color:var(--muted); margin:17px auto 28px; } footer { border-top:1px solid #d0a74b44; padding:23px 7%; color:#8da2c4; font-size:11px; display:flex; justify-content:space-between; letter-spacing:1px; }
+    @media(max-width:800px){ nav{padding:0 20px}.links{display:none}.menu{display:block}.hero{min-height:720px;padding:65px 8%}.hero-art{opacity:.35;right:-70px;bottom:0}.projects{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:20px} }
+    @media(max-width:520px){.shell{width:100%;border:0}.hero{min-height:720px}.projects{grid-template-columns:1fr}.hero-art{right:-130px;transform:scale(.85)}footer{display:block;text-align:center}footer span{display:block;margin-top:10px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="topline"></div>
+    <nav><a class="brand" href="#home"><span class="sigil">A</span> ARUNIKA</a><div class="links"><a href="#home">Home</a><a href="#work">Karya</a><a href="#about">Tentang</a><a href="#contact">Kontak</a></div><button class="menu" aria-label="Buka menu">☰</button></nav>
+    <section class="hero" id="home"><div class="hero-copy"><div class="eyebrow">Portfolio pribadi · Creative developer</div><h1>Merangkai <span>cerita</span> lewat desain.</h1><p>Saya Arunika, seorang designer dan creative developer yang mengubah ide menjadi pengalaman digital yang berani, hangat, dan mudah diingat.</p><div class="actions"><a class="button" href="#work">Lihat karya <span>↗</span></a><a class="button alt" href="#contact">Mari berkenalan</a></div></div><div class="hero-art" aria-hidden="true"><div class="halo"></div><div class="figure"><div class="head"></div><div class="body"></div></div><span class="star" style="top:70px;left:55px">✦</span><span class="star" style="top:150px;right:30px">✧</span><span class="star" style="bottom:100px;left:30px">✦</span></div></section>
+    <div class="ticker">DESIGN · CODE · STORYTELLING <span>✦</span> AVAILABLE FOR SELECTED PROJECTS</div>
+    <section id="work"><div class="section-head"><div class="eyebrow">Selected works</div><h2>Jejak yang pernah dibuat</h2><p>Beberapa proyek pilihan yang lahir dari rasa ingin tahu, kolaborasi, dan perhatian pada detail.</p></div><div class="projects"><article class="project"><div class="project-art one"><strong>NOIR</strong></div><div class="project-info"><small>Brand identity · 2025</small><h3>Noir Coffee House</h3></div></article><article class="project"><div class="project-art two"><strong>ALAM</strong></div><div class="project-info"><small>Web experience · 2025</small><h3>Alam Ruang Kreatif</h3></div></article><article class="project"><div class="project-art three"><strong>RONA</strong></div><div class="project-info"><small>Campaign visual · 2024</small><h3>Rona Festival Seni</h3></div></article></div></section>
+    <section class="about" id="about"><div><div class="eyebrow">A little about me</div><h2>Tenang dalam proses,<br><em>berani dalam hasil.</em></h2><p>Saya percaya karya terbaik muncul dari perpaduan antara strategi yang jelas dan intuisi yang bebas. Mulai dari identitas visual sampai website interaktif, saya membantu brand menemukan suaranya.</p><a class="button" href="#contact">Baca lebih lanjut <span>↗</span></a></div><div class="stats"><div class="stat"><b>06+</b><span>tahun berkarya</span></div><div class="stat"><b>42</b><span>proyek selesai</span></div><div class="stat"><b>18</b><span>brand berkolaborasi</span></div><div class="stat"><b>∞</b><span>ide yang belum selesai</span></div></div></section>
+    <section class="contact" id="contact"><div class="eyebrow">Let’s create something</div><h2>Punya cerita untuk diceritakan?</h2><p>Kirimi saya pesan. Mungkin kita bisa membuat sesuatu yang berarti bersama.</p><a class="button" href="mailto:halo@arunika.studio">halo@arunika.studio <span>↗</span></a></section>
+    <footer><span>© 2025 ARUNIKA STUDIO</span><span>Dibuat dengan rasa ingin tahu dan kopi.</span></footer>
+  </main>
+  <script>
+    const menu = document.querySelector('.menu');
+    const links = document.querySelector('.links');
+    menu.addEventListener('click', () => { const open = links.style.display === 'flex'; links.style.display = open ? '' : 'flex'; if (!open) { links.style.position='absolute'; links.style.top='77px'; links.style.left='0'; links.style.right='0'; links.style.padding='20px'; links.style.background='#081735f5'; links.style.flexDirection='column'; links.style.alignItems='center'; } });
+  </script>
+</body>
+</html>

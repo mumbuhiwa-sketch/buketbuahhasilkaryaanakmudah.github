@@ -1,0 +1,465 @@
+
+/* PENGATURAN DASAR WEBSITE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #111111;
+    color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: 88%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* HEADER DAN LOGO */
+
+header {
+    background: #090909;
+    border-bottom: 1px solid #40351f;
+}
+
+.header-area {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    width: 190px;
+}
+
+/* MENU NAVIGASI */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #dddddd;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.aktif {
+    color: #d5b36a;
+}
+
+nav .menu-daftar {
+    border: 1px solid #c7a45b;
+    padding: 9px 15px;
+    color: #d5b36a;
+}
+
+/* BANNER UTAMA */
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.35)),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero h1 {
+    max-width: 720px;
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+}
+
+.hero p {
+    max-width: 580px;
+    color: #d0d0d0;
+}
+
+/* WARNA EMAS */
+
+.label-emas,
+.kategori {
+    color: #d5b36a;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* TOMBOL */
+
+.tombol {
+    display: inline-block;
+    background: #c5a35d;
+    color: #111111;
+    padding: 13px 22px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 0;
+    cursor: pointer;
+}
+
+.tombol:hover {
+    background: #e0c17b;
+}
+
+.tombol-gelap {
+    background: #171717;
+    color: #e2c47d;
+}
+
+/* JUDUL BAGIAN */
+
+.bagian {
+    padding: 65px 0 15px;
+}
+
+.judul-bagian {
+    text-align: center;
+    margin: 55px auto 35px;
+    max-width: 720px;
+}
+
+.judul-bagian h1,
+.judul-bagian h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 5px 0 10px;
+}
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+.judul-bagian p {
+    color: #bdbdbd;
+}
+
+/* KARTU PRODUK */
+
+.kartu-area {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.kartu {
+    background: #1b1b1b;
+    border: 1px solid #333333;
+}
+
+.kartu img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.kartu-isi {
+    padding: 22px;
+}
+
+.kartu-isi h3 {
+    margin: 4px 0 8px;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.kartu-isi p {
+    color: #bdbdbd;
+}
+
+.tautan {
+    color: #d5b36a;
+    font-size: 14px;
+}
+
+.harga {
+    color: #e1c27b !important;
+    font-weight: bold;
+}
+
+.subjudul {
+    margin: 45px 0 20px;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+/* FITUR TAMBAHAN */
+
+.fitur-area {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 35px 0 60px;
+}
+
+.fitur {
+    padding: 25px;
+    background: #1b1b1b;
+    border: 1px solid #34302a;
+}
+
+.fitur span {
+    color: #d5b36a;
+    font-size: 13px;
+}
+
+.fitur h3 {
+    font-family: Georgia, serif;
+}
+
+.fitur p {
+    color: #bdbdbd;
+}
+
+/* BAGIAN AJAKAN */
+
+.ajakan {
+    background: #c5a35d;
+    color: #111111;
+    padding: 32px;
+    margin: 65px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.ajakan .label-emas {
+    color: #282013;
+}
+
+.ajakan h2 {
+    font-family: Georgia, serif;
+}
+
+/* HALAMAN TENTANG */
+
+.halaman {
+    min-height: 65vh;
+    padding-bottom: 55px;
+}
+
+.tentang-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin: 65px 0;
+}
+
+.tentang-area h1 {
+    font: 40px Georgia, serif;
+}
+
+.tentang-area p {
+    color: #c3c3c3;
+}
+
+.tentang-area img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+}
+
+/* HALAMAN KONTAK */
+
+.kontak-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.kontak-info {
+    background: #1b1b1b;
+    border: 1px solid #363636;
+    padding: 28px;
+}
+
+.kontak-info p {
+    color: #c4c4c4;
+}
+
+/* FORM PENDAFTARAN */
+
+.form-kotak {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    padding: 30px;
+    background: #1b1b1b;
+    border: 1px solid #39332a;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-lebar {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: #e2c47d;
+    font-size: 14px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #555555;
+    background: #101010;
+    color: white;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 1px solid #d5b36a;
+}
+
+.setuju {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0;
+    color: #c9c9c9;
+}
+
+.setuju input {
+    width: auto;
+}
+
+.catatan {
+    color: #999999;
+    font-size: 13px;
+    margin: 25px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080808;
+    border-top: 1px solid #40351f;
+    padding: 25px 0;
+    color: #a9a9a9;
+    font-size: 13px;
+}
+
+.footer-area {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE UNTUK TABLET */
+
+@media (max-width: 800px) {
+
+    .header-area {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .kartu-area,
+    .tentang-area,
+    .kontak-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fitur-area {
+        grid-template-columns: 1fr;
+    }
+
+    .ajakan {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* RESPONSIVE UNTUK HP */
+
+@media (max-width: 520px) {
+
+    .container {
+        width: 92%;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-lebar {
+        grid-column: auto;
+    }
+
+    .form-kotak {
+        padding: 18px;
+    }
+
+    .judul-bagian h1,
+    .judul-bagian h2 {
+        font-size: 30px;
+    }
+
+}

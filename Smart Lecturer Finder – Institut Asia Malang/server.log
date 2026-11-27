@@ -1,0 +1,238 @@
+[Wed Nov 25 15:23:41 2026] PHP 8.5.12 Development Server (http://127.0.0.1:8000) started
+[Wed Nov 25 15:23:44 2026] 127.0.0.1:50280 Accepted
+[Wed Nov 25 15:23:44 2026] 127.0.0.1:50280 [200]: GET /
+[Wed Nov 25 15:23:44 2026] 127.0.0.1:50280 Closing
+[Wed Nov 25 15:24:14 2026] 127.0.0.1:60425 Accepted
+[Wed Nov 25 15:24:14 2026] 127.0.0.1:60425 [200]: GET /v1/usage/current
+[Wed Nov 25 15:24:14 2026] 127.0.0.1:60425 Closing
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:65103 Accepted
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:65103 [200]: GET /
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:65103 Closing
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:57283 Accepted
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:57283 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:57283 Closing
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:52222 Accepted
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:52222 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:15 2026] 127.0.0.1:52222 Closing
+[Wed Nov 25 15:24:16 2026] 127.0.0.1:49670 Accepted
+[Wed Nov 25 15:24:16 2026] 127.0.0.1:49670 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:16 2026] 127.0.0.1:49670 Closing
+[Wed Nov 25 15:24:16 2026] 127.0.0.1:58272 Accepted
+[Wed Nov 25 15:24:16 2026] 127.0.0.1:58272 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:16 2026] 127.0.0.1:58272 Closing
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:60976 Accepted
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:60976 [200]: GET /
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:60976 Closing
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:60052 Accepted
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:56538 Accepted
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:60052 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:60052 Closing
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:56538 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:56538 Closing
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:64541 Accepted
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:64541 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:25 2026] 127.0.0.1:64541 Closing
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:57002 Accepted
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:57002 [200]: GET /login.php
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:57002 Closing
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:58766 Accepted
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:54258 Accepted
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:58766 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:58766 Closing
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:54258 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:54258 Closing
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:62712 Accepted
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:62712 [200]: GET /assets/images/logo-institut-asia.png
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:62712 Closing
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:60718 Accepted
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:60718 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:32 2026] 127.0.0.1:60718 Closing
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:59914 Accepted
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:59914 [200]: GET /login.php
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:59914 Closing
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:49330 Accepted
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:54750 Accepted
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:49330 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:49330 Closing
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:54750 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:54750 Closing
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:63975 Accepted
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:63975 [200]: GET /assets/images/logo-institut-asia.png
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:63975 Closing
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:59920 Accepted
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:59920 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:37 2026] 127.0.0.1:59920 Closing
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:63010 Accepted
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:63010 [302]: POST /login.php
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:63010 Closing
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:52916 Accepted
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:52916 [200]: GET /mahasiswa/dashboard.php
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:52916 Closing
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:56081 Accepted
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:56081 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:56081 Closing
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:65166 Accepted
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:65166 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:65166 Closing
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:62445 Accepted
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:62445 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:41 2026] 127.0.0.1:62445 Closing
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:56666 Accepted
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:56666 [200]: GET /mahasiswa/search.php
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:56666 Closing
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:62841 Accepted
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:62841 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:62841 Closing
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:54621 Accepted
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:54621 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:54621 Closing
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:59423 Accepted
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:59423 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:44 2026] 127.0.0.1:59423 Closing
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:55980 Accepted
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:55980 [200]: GET /mahasiswa/map.php?desk=A1
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:55980 Closing
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:54994 Accepted
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:53514 Accepted
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:53514 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:54994 [200]: GET /assets/js/map.js
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:53514 Closing
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:54994 Closing
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:58334 Accepted
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:58334 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:58334 Closing
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:50472 Accepted
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:50472 [200]: GET /favicon.ico
+[Wed Nov 25 15:24:47 2026] 127.0.0.1:50472 Closing
+[Wed Nov 25 15:30:13 2026] 127.0.0.1:60244 Accepted
+[Wed Nov 25 15:30:13 2026] 127.0.0.1:60244 [200]: GET /v1/usage/current
+[Wed Nov 25 15:30:13 2026] 127.0.0.1:60244 Closing
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:57278 Accepted
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:57278 [200]: GET /index.php
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:57278 Closing
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:53481 Accepted
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:59483 Accepted
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:53481 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:53481 Closing
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:59483 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:59483 Closing
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:52954 Accepted
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:52954 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:18 2026] 127.0.0.1:52954 Closing
+[Wed Nov 25 15:31:22 2026] 127.0.0.1:54984 Accepted
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:54984 [200]: GET /mahasiswa/dashboard.php
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:54984 Closing
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:64090 Accepted
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:53775 Accepted
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:64090 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:64090 Closing
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:53775 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:53775 Closing
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:65225 Accepted
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:65225 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:23 2026] 127.0.0.1:65225 Closing
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:57030 Accepted
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:57030 [200]: GET /index.php
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:57030 Closing
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:64402 Accepted
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:53435 Accepted
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:53435 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:53435 Closing
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:64402 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:27 2026] 127.0.0.1:64402 Closing
+[Wed Nov 25 15:31:28 2026] 127.0.0.1:55539 Accepted
+[Wed Nov 25 15:31:28 2026] 127.0.0.1:55539 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:28 2026] 127.0.0.1:55539 Closing
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:53193 Accepted
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:53193 [200]: GET /mahasiswa/search.php
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:53193 Closing
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:59165 Accepted
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:59708 Accepted
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:59708 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:59708 Closing
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:59165 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:59165 Closing
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:57540 Accepted
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:57540 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:29 2026] 127.0.0.1:57540 Closing
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:57389 Accepted
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:57389 [200]: GET /mahasiswa/map.php
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:57389 Closing
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:54066 Accepted
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:54066 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:60493 Accepted
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:54066 Closing
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:60493 [200]: GET /assets/js/map.js
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:60493 Closing
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:54125 Accepted
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:54125 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:54125 Closing
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:49748 Accepted
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:49748 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:32 2026] 127.0.0.1:49748 Closing
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:50314 Accepted
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:50314 [200]: GET /mahasiswa/dashboard.php
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:50314 Closing
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:59891 Accepted
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:54050 Accepted
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:59891 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:59891 Closing
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:54050 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:54050 Closing
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:62958 Accepted
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:62958 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:36 2026] 127.0.0.1:62958 Closing
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:63009 Accepted
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:63009 [200]: GET /mahasiswa/search.php
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:63009 Closing
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:59078 Accepted
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:62353 Accepted
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:59078 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:59078 Closing
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:62353 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:37 2026] 127.0.0.1:62353 Closing
+[Wed Nov 25 15:31:38 2026] 127.0.0.1:60314 Accepted
+[Wed Nov 25 15:31:38 2026] 127.0.0.1:60314 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:38 2026] 127.0.0.1:60314 Closing
+[Wed Nov 25 15:31:46 2026] 127.0.0.1:57184 Accepted
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:57184 [200]: GET /mahasiswa/map.php?desk=B1
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:57184 Closing
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:63532 Accepted
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:63018 Accepted
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:63532 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:63018 [200]: GET /assets/js/map.js
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:63532 Closing
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:63018 Closing
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:64868 Accepted
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:64868 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:64868 Closing
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:52785 Accepted
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:52785 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:47 2026] 127.0.0.1:52785 Closing
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:55536 Accepted
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:55536 [200]: GET /mahasiswa/search.php
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:55536 Closing
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:58117 Accepted
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:62635 Accepted
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:58117 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:50 2026] 127.0.0.1:58117 Closing
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:62635 [200]: GET /mahasiswa/map.php?desk=B4
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:62635 Closing
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:54222 Accepted
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:61228 Accepted
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:54222 [200]: GET /assets/css/style.css
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:61228 [200]: GET /assets/js/map.js
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:54222 Closing
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:61228 Closing
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:50016 Accepted
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:50016 [200]: GET /assets/images/logo-teknik-informatika.png
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:50016 Closing
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:61403 Accepted
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:61403 [200]: GET /favicon.ico
+[Wed Nov 25 15:31:57 2026] 127.0.0.1:61403 Closing
+[Wed Nov 25 15:35:13 2026] 127.0.0.1:49259 Accepted
+[Wed Nov 25 15:35:13 2026] 127.0.0.1:49259 [200]: GET /v1/usage/current
+[Wed Nov 25 15:35:13 2026] 127.0.0.1:49259 Closing
+[Wed Nov 25 16:04:33 2026] 127.0.0.1:52368 Accepted
+[Wed Nov 25 16:04:33 2026] 127.0.0.1:52368 [200]: GET /v1/usage/current
+[Wed Nov 25 16:04:33 2026] 127.0.0.1:52368 Closing

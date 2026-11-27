@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Data | Portfolio</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="admin-page"><main class="admin-shell glass">
+  <a class="back-link" href="index.html">← Kembali ke portfolio</a>
+  <span class="section-tag">ADMIN DATA MANAGER / LOCAL MODE</span>
+  <h1>Edit <span class="gradient-text">Portfolio</span></h1>
+  <p class="admin-note">Gunakan halaman ini untuk mengatur foto profil, sertifikat, dan proyek. Setelah menyimpan, buka Preview Website.</p>
+
+  <!-- FOTO PROFIL -->
+  <section class="admin-section"><h2>01 / Foto Profil</h2>
+    <form id="profilePhotoForm" class="admin-form">
+      <label>Pilih foto profil<input id="profilePhoto" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      <div class="profile-upload-preview"><img id="profilePhotoPreview" alt="Preview foto profil"><span id="profilePhotoEmpty">Belum ada foto profil</span></div>
+      <button class="btn btn-primary" type="submit">Simpan Foto Profil</button>
+    </form><p id="profilePhotoStatus" class="admin-status"></p>
+  </section>
+
+  <!-- SERTIFIKAT -->
+  <section class="admin-section"><h2>02 / Edit Sertifikat</h2>
+    <label class="admin-help">Pilih sertifikat yang ingin diedit<select id="certificateSelect"></select></label>
+    <form id="certificateForm" class="admin-form">
+      <label>Nama sertifikat<input id="certificateTitle" required></label>
+      <label>Lembaga penerbit<input id="certificateIssuer" required></label>
+      <label>Tahun diperoleh<input id="certificateYear" required></label>
+      <label>Ukuran kertas sertifikat
+        <select id="certificatePaperSize" class="paper-size-select">
+          <option value="A0">A0 — 841 × 1189 mm</option><option value="A1">A1 — 594 × 841 mm</option><option value="A2">A2 — 420 × 594 mm</option><option value="A3">A3 — 297 × 420 mm</option><option value="A4" selected>A4 — 210 × 297 mm</option><option value="A5">A5 — 148 × 210 mm</option><option value="B5">B5 — 176 × 250 mm</option><option value="Letter">Letter — 216 × 279 mm</option><option value="Legal">Legal — 216 × 356 mm</option><option value="Folio">Folio — 216 × 330 mm</option>
+        </select>
+      </label>
+      <div class="paper-size-list" aria-label="Pilihan ukuran kertas"><button type="button" class="paper-chip" data-paper-size="A0">A0</button><button type="button" class="paper-chip" data-paper-size="A1">A1</button><button type="button" class="paper-chip" data-paper-size="A2">A2</button><button type="button" class="paper-chip" data-paper-size="A3">A3</button><button type="button" class="paper-chip active" data-paper-size="A4">A4</button><button type="button" class="paper-chip" data-paper-size="A5">A5</button><button type="button" class="paper-chip" data-paper-size="B5">B5</button><button type="button" class="paper-chip" data-paper-size="Letter">Letter</button><button type="button" class="paper-chip" data-paper-size="Legal">Legal</button><button type="button" class="paper-chip" data-paper-size="Folio">Folio</button></div>
+      <label class="certificate-upload-box" for="certificateFile"><div class="anime-upload-mascot" aria-hidden="true"><span class="mascot-kunai">◆</span><span class="mascot-hair"></span><span class="mascot-headband"><b>✦</b></span><span class="mascot-face"><i></i><i></i><b></b></span><span class="mascot-body"></span><span class="mascot-arm left"></span><span class="mascot-arm right"></span></div><strong>Upload gambar sertifikat</strong><span>Si ninja siap membantu — pilih PNG, JPG, atau WEBP ✦</span><input id="certificateFile" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      <label>Atau URL gambar sertifikat<input id="certificateImage" placeholder="https://..."></label>
+      <p id="certificateFileName" class="admin-help"></p>
+      <div class="admin-form-actions"><button class="btn btn-primary" type="submit">Simpan Sertifikat</button><button class="btn btn-outline" id="newCertificate" type="button">Tambah Sertifikat Baru</button></div>
+    </form><p id="certificateStatus" class="admin-status"></p>
+  </section>
+
+  <!-- PROYEK -->
+  <section class="admin-section"><h2>03 / Edit Proyek</h2>
+    <label class="admin-help">Pilih proyek yang ingin diedit<select id="projectSelect"></select></label>
+    <form id="projectForm" class="admin-form">
+      <label>Nama proyek<input id="projectTitle" required></label>
+      <label>Jenis proyek<input id="projectType" required></label>
+      <label>Kategori proyek<input id="projectCategory" placeholder="Contoh: UI/UX Design"></label>
+      <label>Tahun<input id="projectYear" required></label>
+      <label>Deskripsi<textarea id="projectDescription" rows="4" required></textarea></label>
+      <label>Teknologi, pisahkan dengan koma<input id="projectTech" required></label>
+      <label>Upload file proyek / gambar<input id="projectFile" type="file" accept="image/*,.pdf,.zip,.html,.css,.js"></label>
+      <label>URL gambar proyek (opsional jika upload file)<input id="projectImage" placeholder="https://..."></label>
+      <p id="projectFileName" class="admin-help"></p>
+      <label>URL demo<input id="projectDemo"></label>
+      <label>URL GitHub<input id="projectGithub"></label>
+      <label>Link proyek / Figma (opsional)<input id="projectLink" type="url" placeholder="https://..."></label>
+      <div class="admin-form-actions"><button class="btn btn-primary" type="submit">Simpan Proyek</button><button class="btn btn-outline" id="newProject" type="button">Tambah Proyek Baru</button></div>
+    </form><p id="projectStatus" class="admin-status"></p>
+  </section>
+
+  <div class="admin-actions"><a class="btn btn-outline" href="index.html">Preview Website</a><button class="btn btn-danger" id="resetData" type="button">Reset Data Contoh</button></div>
+  <p class="admin-security">Data teks memakai localStorage, sedangkan file upload besar memakai IndexedDB browser. Batas akhirnya mengikuti ruang penyimpanan browser/perangkat. Untuk admin online yang aman, diperlukan backend dan database.</p>
+</main>
+<script src="js/data.js"></script><script src="js/file-storage.js"></script><script>
+  // Semua fungsi di halaman ini menyimpan data ke localStorage browser.
+  const data=window.portfolioData, byId=id=>document.getElementById(id);
+  const saved=localStorage.getItem('portfolioData');
+  if(saved){try{const parsed=JSON.parse(saved);Object.assign(data,parsed);data.profile=Object.assign(data.profile||{},parsed.profile||{});data.certificates=parsed.certificates||data.certificates;data.projects=parsed.projects||data.projects;}catch(error){console.warn('Data tersimpan tidak terbaca',error);}}
+  const save=()=>{localStorage.setItem('portfolioData',JSON.stringify(data));pushRemote(data);};
+  async function pushRemote(source){try{const remote=JSON.parse(JSON.stringify(source));remote._uploads={};const items=[...(remote.projects||[]),...(remote.certificates||[])];for(const item of items){for(const key of ['imageFileId','fileId']){if(!item[key])continue;const id=item[key];const encoded=await portfolioFileStorage.getDataUrl(id);if(encoded)remote._uploads[id]=encoded;if(key==='imageFileId')item.image='uploads/'+id;else item.file='uploads/'+id;delete item[key];}}await fetch('api.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(remote)});}catch(error){console.warn('Sinkronisasi server gagal',error);}}
+  const photoInput=byId('profilePhoto'), photoPreview=byId('profilePhotoPreview'), photoEmpty=byId('profilePhotoEmpty');
+  function showPhoto(src){photoPreview.src=src||'';photoPreview.classList.toggle('has-image',Boolean(src));photoEmpty.hidden=Boolean(src);}
+  showPhoto(data.profile.photo);
+  photoInput.addEventListener('change',()=>{const file=photoInput.files[0];if(!file)return;if(!file.type.startsWith('image/')){byId('profilePhotoStatus').textContent='Pilih file gambar yang valid.';return;}const reader=new FileReader();reader.onload=()=>showPhoto(reader.result);reader.readAsDataURL(file);});
+  byId('profilePhotoForm').addEventListener('submit',e=>{e.preventDefault();if(!photoPreview.classList.contains('has-image')){byId('profilePhotoStatus').textContent='Pilih foto terlebih dahulu.';return;}try{data.profile.photo=photoPreview.src;save();byId('profilePhotoStatus').textContent='Foto profil berhasil disimpan. Buka Preview Website untuk melihatnya.';}catch(error){byId('profilePhotoStatus').textContent='Foto terlalu besar untuk disimpan. Gunakan gambar yang lebih kecil.';}});
+  const readFile=(input,callback)=>callback(input.files[0]||null);
+  const certificateSelect=byId('certificateSelect'); let certificateIndex=0;
+  function refreshCertificates(){certificateSelect.innerHTML='';data.certificates.forEach((item,index)=>{const option=document.createElement('option');option.value=index;option.textContent=(index+1)+'. '+item.title;certificateSelect.appendChild(option);});if(data.certificates.length)certificateSelect.value=certificateIndex;}
+  const paperSize=byId('certificatePaperSize');
+  function setPaperSize(value){paperSize.value=value||'A4';document.querySelectorAll('.paper-chip').forEach(chip=>chip.classList.toggle('active',chip.dataset.paperSize===paperSize.value));}
+  function loadCertificate(){const item=data.certificates[certificateIndex]||{};byId('certificateTitle').value=item.title||'';byId('certificateIssuer').value=item.issuer||'';byId('certificateYear').value=item.year||'';byId('certificateImage').value=item.image&& !item.image.startsWith('data:')?item.image:'';byId('certificateFile').value='';byId('certificateFileName').textContent=item.image&&item.image.startsWith('data:')?'File gambar tersimpan di browser.':'';setPaperSize(item.paperSize);}
+  refreshCertificates();loadCertificate();
+  certificateSelect.addEventListener('change',()=>{certificateIndex=Number(certificateSelect.value);loadCertificate();});
+  document.querySelectorAll('.paper-chip').forEach(chip=>chip.addEventListener('click',()=>setPaperSize(chip.dataset.paperSize))); paperSize.addEventListener('change',()=>setPaperSize(paperSize.value));
+  byId('newCertificate').addEventListener('click',()=>{certificateIndex=-1;byId('certificateForm').reset();setPaperSize('A4');byId('certificateFileName').textContent='Mode tambah sertifikat baru.';});
+  byId('certificateFile').addEventListener('change',()=>{const file=byId('certificateFile').files[0];byId('certificateFileName').textContent=file?`File dipilih: ${file.name}`:'';});
+  byId('certificateForm').addEventListener('submit',e=>{e.preventDefault();const imageUrl=byId('certificateImage').value.trim();readFile(byId('certificateFile'),file=>{const old=certificateIndex>=0?data.certificates[certificateIndex]:{};const store=file?portfolioFileStorage.put(file):Promise.resolve(old.imageFileId||'');store.then(imageFileId=>{const item={title:byId('certificateTitle').value,issuer:byId('certificateIssuer').value,year:byId('certificateYear').value,paperSize:paperSize.value,image:file?'':imageUrl||old.image||'',imageFileId};if(!item.image&&!imageFileId){byId('certificateStatus').textContent='Upload gambar atau isi URL gambar terlebih dahulu.';return;}if(certificateIndex<0){data.certificates.push(item);certificateIndex=data.certificates.length-1;}else data.certificates[certificateIndex]=item;save();refreshCertificates();loadCertificate();byId('certificateStatus').textContent='Sertifikat berhasil disimpan.';}).catch(()=>byId('certificateStatus').textContent='File gagal disimpan. Ruang penyimpanan browser tidak mencukupi.');});});
+
+  const select=byId('projectSelect'); let projectIndex=0;
+  function refreshProjects(){select.innerHTML='';data.projects.forEach((project,index)=>{const option=document.createElement('option');option.value=index;option.textContent=(index+1)+'. '+project.title;select.appendChild(option);});if(data.projects.length)select.value=projectIndex;}
+  refreshProjects();
+  function loadProject(){const project=data.projects[projectIndex]||{};byId('projectTitle').value=project.title||'';byId('projectType').value=project.type||'';byId('projectCategory').value=project.category||'';byId('projectYear').value=project.year||'';byId('projectDescription').value=project.description||'';byId('projectTech').value=(project.tech||[]).join(', ');byId('projectImage').value=project.image&& !project.image.startsWith('data:')?project.image:'';byId('projectFile').value='';byId('projectDemo').value=project.demo||'';byId('projectGithub').value=project.github||'';byId('projectLink').value=project.link||'';}
+  loadProject(); select.addEventListener('change',()=>{projectIndex=Number(select.value);loadProject();});
+  byId('projectFile').addEventListener('change',()=>{const file=byId('projectFile').files[0];byId('projectFileName').textContent=file?`File dipilih: ${file.name}`:'';});
+  byId('newProject').addEventListener('click',()=>{projectIndex=-1;byId('projectForm').reset();byId('projectImage').required=false;byId('projectFileName').textContent='Mode tambah proyek baru.';});
+  byId('projectForm').addEventListener('submit',e=>{e.preventDefault();const imageUrl=byId('projectImage').value.trim();readFile(byId('projectFile'),file=>{const old=projectIndex>=0?data.projects[projectIndex]:{};portfolioFileStorage.put(file).then(fileId=>{const isImage=file&&file.type.startsWith('image/');const project={...old,title:byId('projectTitle').value,type:byId('projectType').value,category:byId('projectCategory').value,year:byId('projectYear').value,description:byId('projectDescription').value,tech:byId('projectTech').value.split(',').map(item=>item.trim()).filter(Boolean),image:isImage?'':imageUrl||old.image||'',imageFileId:isImage?fileId:'',fileId:isImage?'':fileId,fileName:file?.name||'',demo:byId('projectDemo').value,github:byId('projectGithub').value,link:byId('projectLink').value.trim()};if(projectIndex<0){data.projects.push(project);projectIndex=data.projects.length-1;}else data.projects[projectIndex]=project;save();refreshProjects();loadProject();byId('projectImage').required=false;byId('projectStatus').textContent='Proyek berhasil disimpan dan akan tampil di bagian My Projects.';}).catch(()=>byId('projectStatus').textContent='File gagal disimpan. Ruang penyimpanan browser tidak mencukupi.');});});
+  byId('resetData').addEventListener('click',()=>{localStorage.removeItem('portfolioData');location.reload();});
+</script></body></html>

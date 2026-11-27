@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musa Umbu Hiwa Jurumana | Portofolio IT</title>
+  <meta name="description" content="Portofolio Musa Umbu Hiwa Jurumana untuk posisi IT Support, Staff IT, Teknisi Komputer, dan Teknisi Jaringan">
+  <meta name="keywords" content="portfolio, developer, cv, web developer, ui ux">
+  <meta property="og:title" content="Personal Portfolio">
+  <meta property="og:description" content="Anime Futuristic Personal Portfolio">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">LOADING PROFILE<span class="dots">...</span></div>
+  </div>
+
+  <canvas id="particles"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text" id="navLogo">PORTFOLIO</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Beranda</a></li>
+        <li><a href="#anime" class="nav-link">Anime</a></li>
+        <li><a href="#about" class="nav-link">Profil</a></li>
+        <li><a href="#projects" class="nav-link">Karya</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="admin-manage.html" class="admin-link" title="Admin Panel">⚙</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <div class="hero-badge"><span class="pulse-dot"></span> Siap Bekerja</div>
+        <p class="hero-greeting">Halo, saya</p>
+        <h1 class="hero-name" id="heroName">Your Name</h1>
+        <h2 class="hero-title"><span class="typing" id="typing"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc" id="heroDesc"></p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary">Lihat CV</a>
+          <button class="btn btn-secondary" id="downloadCV" hidden>Unduh CV PDF</button>
+          <a href="#projects" class="btn btn-outline">Lihat Proyek</a>
+        </div>
+        <div class="hero-social" id="heroSocial"></div>
+      </div>
+      <div class="hero-image">
+        <div class="image-frame">
+          <div class="frame-glow"></div>
+          <img id="heroPhoto" src="" alt="Profile">
+          <div class="frame-corner tl"></div>
+          <div class="frame-corner tr"></div>
+          <div class="frame-corner bl"></div>
+          <div class="frame-corner br"></div>
+        </div>
+        <div class="floating-badge badge-1">IT Support</div>
+        <div class="floating-badge badge-2">Teknisi Komputer</div>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- ANIME PICKS -->
+  <section class="section anime-section" id="anime">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / ANIME PICKS</span>
+        <h2 class="section-title">Anime <span class="gradient-text">Pilihan</span></h2>
+        <p class="section-intro">Beberapa anime keren yang selalu jadi sumber inspirasi dan teman saat ngoding.</p>
+      </div>
+      <div class="anime-grid">
+        <article class="anime-card glass">
+          <div class="anime-poster ninja-poster naruto-poster" data-tilt-card><img class="anime-poster-image" src="https://images.hdqwalls.com/walls/thumb/anime-girl-walking-horizon-4k-n8.jpg" alt="Naruto anime artwork" loading="lazy"><span class="ninja-character">NARUTO</span>
+            <span class="anime-number">01</span><span class="anime-score">★ 9.2</span>
+          </div>
+          <div class="anime-body"><span class="anime-genre">Ninja · Shonen</span><h3>Naruto Uzumaki</h3><p>Ninja pantang menyerah dengan chakra kuat, jurus Rasengan, dan semangat menjadi Hokage.</p></div>
+        </article>
+        <article class="anime-card glass">
+          <div class="anime-poster ninja-poster sasuke-poster" data-tilt-card><img class="anime-poster-image" src="https://images.hdqwalls.com/walls/thumb/anime-original-girl-with-mask-y7.jpg" alt="Sasuke anime artwork" loading="lazy"><span class="ninja-character">SASUKE</span>
+            <span class="anime-number">02</span><span class="anime-score">★ 9.1</span>
+          </div>
+          <div class="anime-body"><span class="anime-genre">Ninja · Rival</span><h3>Sasuke Uchiha</h3><p>Pengguna Sharingan dengan gaya bertarung cepat, tajam, dan penuh aura misterius.</p></div>
+        </article>
+        <article class="anime-card glass">
+          <div class="anime-poster ninja-poster kakashi-poster" data-tilt-card><img class="anime-poster-image" src="https://images.hdqwalls.com/walls/thumb/cyberpunk-masked-girl-c3.jpg" alt="Kakashi anime artwork" loading="lazy"><span class="ninja-character">KAKASHI</span>
+            <span class="anime-number">03</span><span class="anime-score">★ 8.9</span>
+          </div>
+          <div class="anime-body"><span class="anime-genre">Ninja · Sensei</span><h3>Kakashi Hatake</h3><p>Guru ninja legendaris yang tenang, cerdas, dan selalu siap melindungi timnya.</p></div>
+        </article>
+        <article class="anime-card glass">
+          <div class="anime-poster ninja-poster itachi-poster" data-tilt-card><img class="anime-poster-image" src="https://images.hdqwalls.com/walls/thumb/anime-girl-devil-eyes-fd.jpg" alt="Itachi anime artwork" loading="lazy"><span class="ninja-character">ITACHI</span>
+            <span class="anime-number">04</span><span class="anime-score">★ 8.8</span>
+          </div>
+          <div class="anime-body"><span class="anime-genre">Ninja · Akatsuki</span><h3>Itachi Uchiha</h3><p>Shinobi jenius dengan kisah pengorbanan, genjutsu, dan loyalitas yang dalam.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / TENTANG SAYA</span>
+        <h2 class="section-title">Tentang <span class="gradient-text">Saya</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-info glass">
+          <h3>Informasi Pribadi</h3>
+          <div class="info-list" id="personalInfo"></div>
+        </div>
+        <div class="about-content">
+          <div class="glass about-card"><h3>Tentang Saya</h3><p id="personality"></p></div>
+          <div class="glass about-card"><h3>Tujuan Karier</h3><p id="careerGoal"></p></div>
+          <div class="glass about-card"><h3>Visi</h3><p id="vision"></p></div>
+          <div class="glass about-card"><h3>Misi</h3><p id="mission"></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / PENDIDIKAN</span>
+        <h2 class="section-title">Riwayat <span class="gradient-text">Pendidikan</span></h2>
+      </div>
+      <div class="timeline" id="educationTimeline"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / KEAHLIAN</span>
+        <h2 class="section-title">Keahlian <span class="gradient-text">Teknis</span></h2>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- MY PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">07 / MY PROJECTS</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-intro">Some of my works and projects that represent my creativity, technical skills, and passion for technology.</p>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- SOFT SKILLS -->
+  <section class="section" id="soft-skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / SOFT SKILLS</span>
+        <h2 class="section-title">Keterampilan <span class="gradient-text">Nonteknis</span></h2>
+      </div>
+      <div class="skills-grid soft-skills-grid" id="softSkillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / PENGALAMAN</span>
+        <h2 class="section-title">Pengalaman <span class="gradient-text">Saya</span></h2>
+      </div>
+      <div class="timeline" id="experienceTimeline"></div>
+    </div>
+  </section>
+
+  <!-- CAREER INTERESTS -->
+  <section class="section" id="career-interests">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 / MINAT KARIER</span>
+        <h2 class="section-title">Bidang <span class="gradient-text">yang Diminati</span></h2>
+        <p class="section-intro">Posisi yang menjadi tujuan karier saya.</p>
+      </div>
+      <div class="career-interest-grid" id="careerInterests"></div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">08 / SERTIFIKAT</span>
+        <h2 class="section-title">Sertifikat <span class="gradient-text">Saya</span></h2>
+      </div>
+      <div class="certs-grid" id="certsGrid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">09 / KONTAK</span>
+        <h2 class="section-title">Hubungi <span class="gradient-text">Saya</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass">
+          <h3>Hubungi Saya</h3>
+          <p>Silakan hubungi saya melalui informasi kontak yang tercantum.</p>
+          <div class="contact-list" id="contactList"></div>
+          <a href="#" class="btn btn-whatsapp" id="waButton" target="_blank">💬 Chat on WhatsApp</a>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <h3>Kirim Pesan</h3>
+          <div class="form-group"><input type="text" id="formName" placeholder="Nama Anda" required></div>
+          <div class="form-group"><input type="email" id="formEmail" placeholder="Email Anda" required></div>
+          <div class="form-group"><input type="text" id="formSubjek" placeholder="Subjek" required></div>
+          <div class="form-group"><textarea id="formMessage" placeholder="Pesan Anda" rows="5" required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message ✉</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> <span id="footerName">Your Name</span>. Crafted with 💜</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/file-storage.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

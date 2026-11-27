@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Editor | Portfolio</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="admin-page"><main class="admin-shell glass">
+  <a class="back-link" href="index.html">← Kembali ke portfolio</a>
+  <span class="section-tag">ADMIN CONSOLE / LOCAL MODE</span><h1>Portfolio <span class="gradient-text">Control Room</span></h1>
+  <p class="admin-note">Edit data, klik Simpan, lalu buka Preview Website. Data tersimpan di browser ini.</p>
+  <!-- BAGIAN 1: EDIT NAMA DAN IDENTITAS -->
+  <section class="admin-section"><h2>MUSA UMBU HIWA JURUMANA</h2><p class="admin-help">Bagian ini mengubah nama yang tampil di Home, footer, dan profil.</p>
+    <form id="profileForm" class="admin-form"><label>MUSA UMBU HIWA JURUMANA<input id="adminName" required></label><label>Profesi<input id="adminRole" required></label><label>Foto profil<input id="adminPhoto" type="file" accept="image/*"><small class="admin-help">Pilih foto dari komputer. Foto disimpan di browser ini untuk preview.</small></label><label>Deskripsi<textarea id="adminDescription" rows="4" required></textarea></label><label>Email<input id="adminEmail" type="email" required></label><label>Nomor WhatsApp<input id="adminPhone" required></label><button class="btn btn-primary" type="submit">Simpan Identitas</button></form><p id="profileStatus" class="admin-status"></p>
+  </section>
+  <!-- BAGIAN 2: EDIT SERTIFIKAT -->
+  <section class="admin-section"><h2>02 / Sertifikat</h2><p class="admin-help">Isi nama sertifikat, lembaga, tahun, dan URL gambar sertifikat.</p>
+    <form id="certificateForm" class="admin-form"><label>Nama sertifikat<input id="certificateTitle" required></label><label>Lembaga penerbit<input id="certificateIssuer" required></label><label>Tahun diperoleh<input id="certificateYear" required></label><label>URL / lokasi gambar<input id="certificateImage" required></label><button class="btn btn-primary" type="submit">Simpan Sertifikat</button></form><p id="certificateStatus" class="admin-status"></p>
+  </section>
+  <div class="admin-actions"><a class="btn btn-outline" href="index.html">Preview Website</a><button class="btn btn-danger" id="resetData" type="button">Reset Data Contoh</button></div><p class="admin-security">Catatan: ini editor lokal untuk belajar. Login aman dan database online perlu backend server.</p>
+</main>
+<script src="js/data.js"></script><script>
+  // KODE ADMIN: membaca data, mengisi form, lalu menyimpan perubahan.
+  const data=window.portfolioData, saved=localStorage.getItem('portfolioData'), byId=id=>document.getElementById(id);
+  if(saved){try{const parsed=JSON.parse(saved);Object.assign(data,parsed);data.profile=Object.assign(data.profile||{},parsed.profile||{});data.certificates=parsed.certificates||data.certificates;}catch(error){console.warn('Data tersimpan tidak terbaca',error);}}
+  const profile=data.profile, certificate=data.certificates[0]||{title:'',issuer:'',year:'',image:''};
+  byId('adminName').value=profile.name; byId('adminRole').value=profile.role; byId('adminDescription').value=profile.description; byId('adminEmail').value=profile.email; byId('adminPhone').value=profile.phone;
+  byId('certificateTitle').value=certificate.title; byId('certificateIssuer').value=certificate.issuer; byId('certificateYear').value=certificate.year; byId('certificateImage').value=certificate.image;
+  byId('profileForm').addEventListener('submit',e=>{e.preventDefault();profile.name=byId('adminName').value;profile.role=byId('adminRole').value;profile.description=byId('adminDescription').value;profile.email=byId('adminEmail').value;profile.phone=byId('adminPhone').value;const file=byId('adminPhoto').files[0];if(file){const reader=new FileReader();reader.onload=()=>{profile.photo=reader.result;localStorage.setItem('portfolioData',JSON.stringify(data));byId('profileStatus').textContent='Identitas dan foto berhasil disimpan.';};reader.readAsDataURL(file);}else{localStorage.setItem('portfolioData',JSON.stringify(data));byId('profileStatus').textContent='Identitas berhasil disimpan.';}});
+  byId('certificateForm').addEventListener('submit',e=>{e.preventDefault();data.certificates[0]={title:byId('certificateTitle').value,issuer:byId('certificateIssuer').value,year:byId('certificateYear').value,image:byId('certificateImage').value};localStorage.setItem('portfolioData',JSON.stringify(data));byId('certificateStatus').textContent='Sertifikat berhasil disimpan.';});
+  byId('resetData').addEventListener('click',()=>{localStorage.removeItem('portfolioData');location.reload();});
+</script></body></html>

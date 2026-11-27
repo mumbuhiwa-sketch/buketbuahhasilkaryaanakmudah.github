@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - Aurelia Motors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER: logo dan menu navigasi -->
+    <header>
+        <div class="container header-area">
+
+            <a href="index.html" class="logo">
+                <img src="gambar/logo.png..webp" alt="Logo Aurelia Motors">
+            </a>
+
+            <nav>
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="kontak.html">Kontak</a>
+                <a class="menu-daftar aktif" href="pendaftaran.html">Pendaftaran</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- MAIN: formulir pendaftaran minat kendaraan -->
+    <main class="container halaman">
+
+        <div class="judul-bagian">
+
+            <p class="label-emas">FORMULIR PELANGGAN</p>
+
+            <h1>Pendaftaran Minat Kendaraan</h1>
+
+            <p>
+                Silakan isi data berikut dengan benar.
+            </p>
+
+        </div>
+
+        <!-- FORM PENDAFTARAN -->
+        <form class="form-kotak" action="#" method="get">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label for="nama">Nama Lengkap</label>
+
+                    <input type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama lengkap"
+                    required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">Alamat Email</label>
+
+                    <input type="email"
+                    id="email"
+                    name="email"
+                    placeholder="nama@email.com"
+                    required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="telepon">Nomor Telepon</label>
+
+                    <input type="tel"
+                    id="telepon"
+                    name="telepon"
+                    placeholder="08xxxxxxxxxx"
+                    pattern="[0-9]{10,13}"
+                    required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="jenis">Jenis Kendaraan</label>
+
+                    <select id="jenis" name="jenis" required>
+
+                        <option value="">Pilih kendaraan</option>
+                        <option>Mobil</option>
+                        <option>Sepeda Motor</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group form-lebar">
+
+                    <label for="produk">Produk yang Diminati</label>
+
+                    <input type="text"
+                    id="produk"
+                    name="produk"
+                    placeholder="Contoh: Porsche 911 Carrera"
+                    required>
+
+                </div>
+
+                <div class="form-group form-lebar">
+
+                    <label for="alamat">Alamat</label>
+
+                    <textarea id="alamat"
+                    name="alamat"
+                    rows="3"
+                    placeholder="Masukkan alamat Anda"></textarea>
+
+                </div>
+
+                <div class="form-group form-lebar">
+
+                    <label for="pesan">Pertanyaan atau Catatan</label>
+
+                    <textarea id="pesan"
+                    name="pesan"
+                    rows="4"
+                    placeholder="Tuliskan pertanyaan Anda"></textarea>
+
+                </div>
+
+            </div>
+
+            <label class="setuju">
+
+                <input type="checkbox" required>
+
+                Saya menyatakan data yang diisi sudah benar.
+
+            </label>
+
+            <button class="tombol tombol-submit" type="submit">
+                KIRIM PENDAFTARAN
+            </button>
+
+            <p class="catatan">
+                Formulir ini merupakan simulasi tugas HTML.
+                Data belum disimpan ke database atau server.
+            </p>
+
+        </form>
+
+    </main>
+
+    <!-- FOOTER: informasi penutup halaman -->
+    <footer>
+        <div class="container footer-area">
+            <p><strong>AURELIA MOTORS</strong> | Luxury Showroom</p>
+            <p>&copy; 2026 Project UTS Pemrograman Web 1</p>
+        </div>
+    </footer>
+
+</body>
+</html>
